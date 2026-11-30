@@ -255,3 +255,5 @@ data/dataset/restaurants/clean.csv
 data/dataset/restaurants/dirty.csv
 data/dataset/restaurants/errors.csv
 meta.json
+dataset/AddressTable/
+dataset/AddressTable.zip

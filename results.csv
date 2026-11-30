@@ -1,0 +1,7 @@
+dataset,method,config,precision,recall,f1,run_time_s,uses_llm,prompt_tokens,completion_tokens,total_tokens,excluidos,pred
+administrativeName,raha_b20_s0,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 0}",0.927,0.922,0.924,106.58,False,,,,0,outputs/administrativeName/raha_b20_s0/pred.csv
+administrativeName,raha_b20_s1,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 1}",0.863,0.948,0.903,128.25,False,,,,0,outputs/administrativeName/raha_b20_s1/pred.csv
+administrativeName,raha_b20_s2,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 2}",0.854,0.96,0.904,122.33,False,,,,0,outputs/administrativeName/raha_b20_s2/pred.csv
+administrativeUnname,raha_b20_s0,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 0}",0.913,0.933,0.923,400.46,False,,,,0,outputs/administrativeUnname/raha_b20_s0/pred.csv
+administrativeUnname,raha_b20_s1,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 1}",0.939,0.886,0.912,424.9,False,,,,0,outputs/administrativeUnname/raha_b20_s1/pred.csv
+administrativeUnname,raha_b20_s2,"{""algorithms"": ""OD+PVD+RVD+KBVD"", ""budget"": 20, ""classifier"": ""GBC"", ""seed"": 2}",0.873,0.939,0.905,408.41,False,,,,0,outputs/administrativeUnname/raha_b20_s2/pred.csv
